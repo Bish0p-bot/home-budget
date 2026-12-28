@@ -1,0 +1,5 @@
+node_modules/
+public/css/style.css
+.env
+*.log
+setup.sh
