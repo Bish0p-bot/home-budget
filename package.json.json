@@ -1,0 +1,14 @@
+{
+  "name": "home-budget",
+  "version": "1.0.0",
+  "description": "Домашний бюджет — Экзаменационный билет №19 (без Firebase)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "bcryptjs": "^2.4.3",
+    "express-session": "^1.18.0"
+  }
+}
